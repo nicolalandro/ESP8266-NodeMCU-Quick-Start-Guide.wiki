@@ -6,7 +6,7 @@ Se non vi bastano le informazioni qui scritte si può far riferimento alla [docu
 # Quick Start
 
 ## Installare i Driver
-Potrebbe non essere necessario installare il driver, il vostro pc potrebbe riconosce la Board automaticamente.
+Potrebbe non essere necessario installare il driver, il vostro pc potrebbe riconosce la Board automaticamente dopo averla collegata.
 Se ciò non accade, è necessario installare i driver. Se avete un NodeMCU v0.9 o un chip per il seriale-USB chx i driver sono scaricabili in versione aggiornata su [questo sito](http://www.wch.cn/download/CH341SER_LINUX_ZIP.html) (per windows è il file .zip senza esplicitamente scritto windows).
 Per installare i driver su linux è necessario 
 * compilare, quindi dopo essersi posizionati col terminale nella cartella contenente il driver eseguire il comando:
