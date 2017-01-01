@@ -1,0 +1,1 @@
+Questa wiki è stata ricavata grazie alle mie esperienze personali sulla board NodeMCU v0.9
