@@ -43,7 +43,7 @@ Si può utilizzare esptool da linux nel seguente modo:
 ## Prorgramming
 Si può programmare con:
 * [Arduino Ide](http://www.arduino.org/downloads): 
- * necessario installare le [Board ESP](https://github.com/esp8266/Arduino)
+ * necessario installare le [Board ESP](https://github.com/esp8266/Arduino) dal board manager tramite il json (Boards manager link: http://arduino.esp8266.com/stable/package_esp8266com_index.json)
  * linguaggio C like
  * sconsigliato per il poco controllo 
 * [ESPlorer](https://esp8266.ru/esplorer/):
