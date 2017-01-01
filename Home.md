@@ -1,5 +1,6 @@
-# ESP8266-NodeMCU
-Su questo repository sulla pagina della wiki farò una piccola guida basilaree su come utilizzare la Board sopra citata.
+# Introduzione
+
+Su questo repository sulla pagina della wiki farò una piccola guida basilaree su come utilizzare la Board ESP8266-NodeMCU starterkit.
 Se non vi bastano le informazioni qui scritte si può far riferimento alla [documentazione NodeMCU](http://nodemcu.readthedocs.io/en/master/).
 
 # Quick Start
