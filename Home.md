@@ -48,6 +48,6 @@ Si può programmare con:
  * sconsigliato per il poco controllo 
 * [ESPlorer](https://esp8266.ru/esplorer/):
  * utilizzabile direttamente
- * linguaggio Python like
+ * lua: linguaggio Python like
  * consigliato
 
