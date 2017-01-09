@@ -50,5 +50,5 @@ Si può programmare con:
  * utilizzabile direttamente
  * lua: linguaggio Python like
  * consigliato
-  * terst
+     * test
 
