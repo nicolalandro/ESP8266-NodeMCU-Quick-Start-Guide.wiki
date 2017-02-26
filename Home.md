@@ -46,6 +46,7 @@ Si può programmare con:
  * necessario installare le [Board ESP](https://github.com/esp8266/Arduino) dal board manager utilizzando il json (Boards manager link: http://arduino.esp8266.com/stable/package_esp8266com_index.json)
  * linguaggio C like
  * sconsigliato per il poco controllo 
+ * si possono trovare i primi passi [qui](https://internetdellecase.wordpress.com/2016/02/22/esp8266-esp-12-primi-passi/)
 * [ESPlorer](https://esp8266.ru/esplorer/):
  * utilizzabile direttamente
  * lua: linguaggio Python like
