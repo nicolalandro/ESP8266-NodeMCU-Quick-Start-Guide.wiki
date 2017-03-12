@@ -9,5 +9,5 @@ Arduino IDE > Strumeti
 
 #Codice di esempio
 Si trovano in Esempi:
-* 0-Blink
-* 1-http_get
+* 0-blink.ino
+* 1-http_get.ino
