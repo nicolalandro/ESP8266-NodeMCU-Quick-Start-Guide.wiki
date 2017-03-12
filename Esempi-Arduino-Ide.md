@@ -1,3 +1,5 @@
+[Hackthon POuL](https://slides.poul.org/2015/hackathon-iot/#/)
+
 # Settaggi
 Arduino IDE > Strumeti
 * Sceda: "NodeMCU 0.9 (ESP-12 Module)"
