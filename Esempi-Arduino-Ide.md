@@ -13,3 +13,4 @@ Arduino IDE > Strumeti
 Si trovano in Esempi:
 * [blink](https://github.com/nicolalandro/ESP8266-NodeMCU-Quick-Start-Guide/blob/master/Esempi/0-blick.ino)
 * [http get](https://github.com/nicolalandro/ESP8266-NodeMCU-Quick-Start-Guide/blob/master/Esempi/1-http_get.ino)
+* [https get](https://github.com/nicolalandro/ESP8266-NodeMCU-Quick-Start-Guide/blob/master/Esempi/2-https_get.ino)
