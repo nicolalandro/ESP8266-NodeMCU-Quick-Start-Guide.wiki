@@ -31,7 +31,7 @@ Ora è possibile programmare la board connettendola al vostro PC
 
 ## Rilanciare il programma dall'inizio
 * GPIO 15: LOW (D8)
-* 3.3 - GND per un attimo, si vedrà lampeggiare una luce
+* 3.3 - GND per un attimo, si vedrà lampeggiare una luce 1 volta sola
 * GPIO 2: HIGH (D4)
 
 ## Lanciare il programma all'avvio
