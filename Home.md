@@ -29,6 +29,15 @@ Per andare in programming mode sulla Board si devono configurare i seguenti pin:
 
 Ora è possibile programmare la board connettendola al vostro PC
 
+## Rilanciare il programma dall'inizio
+* GPIO 15: LOW (D8)
+* 3.3 - GND per un attimo, si vedrà lampeggiare una luce
+* GPIO 2: HIGH (D4)
+
+## Lanciare il programma all'avvio
+* GPIO 15: LOW (D8)
+* Collegare il cavo USB
+
 ## Flashing Firmware
 Si può fare da windows con tool grafici scaricabili a [questo link](https://github.com/nodemcu/nodemcu-flasher). Oppure su tutte le piattaforme con [esptool](https://github.com/espressif/esptool).
 Dobbiamo anche scaricare il firmware NodeMCU che possiamo trovare [qui](https://github.com/nodemcu/nodemcu-firmware/releases) (a noi serve il .bin).
