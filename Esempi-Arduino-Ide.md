@@ -9,7 +9,7 @@ Arduino IDE > Strumeti
 * Porta: "/dev/ttyUSB0" ``quello che c'è``
 * Programmatore: "AVRISP mkII"
 
-#Codice di esempio
+# Codice di esempio
 Si trovano in Esempi:
 * [blink](https://github.com/nicolalandro/ESP8266-NodeMCU-Quick-Start-Guide/blob/master/Esempi/0-blick.ino)
 * [http get](https://github.com/nicolalandro/ESP8266-NodeMCU-Quick-Start-Guide/blob/master/Esempi/1-http_get.ino)
